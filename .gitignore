@@ -1,0 +1,13 @@
+# Environnement Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Outils / skills locaux Streamlit (créés automatiquement dans VS Code)
+.agents/
+
+# Fichiers OS / IDE
+.DS_Store
+.vscode/
