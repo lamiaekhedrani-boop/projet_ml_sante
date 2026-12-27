@@ -31,3 +31,6 @@ projet_ml_sante/
 ├── requirements.txt
 └── README.md
 ```
+
+## Vidéo de démonstration
+[Voir la vidéo de démonstration](video/Screencast%20From%202026-12-27%2011-26-03.mp4)
